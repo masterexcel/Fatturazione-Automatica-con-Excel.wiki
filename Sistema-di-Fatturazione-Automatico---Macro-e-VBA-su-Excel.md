@@ -18,6 +18,7 @@ Prima di tutto, dato che è per utenti a digiuno di VBA, il file sarà un insiem
 
 ## Altre Lezioni di Excel
 Se non hai capito molto di quello detto finora o se hai capito eccome :) in entrambi i casi puoi **migliorare le tue capacità con Excel**.
+
 Inizia il tuo percorso con un click: [**MasterExcel.it**](http://masterexcel.it/)
 
 
