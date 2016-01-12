@@ -1,4 +1,5 @@
 # Lezione Pratica - Macro e VBA su Excel
+Questa lezione è un anticipazione del **Corso Excel** che sto preparando, la sua data di rilascio è prevista per l'Aprile del 2016.
 In questa **lezione**, adiamo a vedere una **Macro **che esegue la fatturazione in automatico. Ovvero, fa i calcoli, salva e stampa le fatture, tutto in automatico.
 
 ## Perché usare Excel?
