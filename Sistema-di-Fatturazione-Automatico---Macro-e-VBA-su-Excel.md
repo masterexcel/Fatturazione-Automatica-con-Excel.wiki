@@ -14,7 +14,7 @@ Prima di tutto, dato che è per utenti a digiuno di VBA, il file sarà un insiem
 -	**Inserire i dati del cliente** (nome, numero di partita IVA obbligatori)
 -	**Inserire i prodotti** (o servizi) venduti a mano, si potrebbe anche automatizzare, poi lo vedremmo meglio.
 -	**Calcolo** delle percentuali IVA, subtotale e totale (con formule dinamiche)
--	La macro eseguirà di seguito: **creazione numero univoco** fattura, **salvataggio in tabella** apposita dei dati rilevanti, **Stampa **della fattura, **salvataggio in pdf** scrivendo nel nome del file il numero della fattura e la data corrente (per archiviazione). 
+-	La macro eseguirà di seguito: **creazione numero univoco** fattura, **salvataggio in tabella** apposita dei dati rilevanti, **Stampa** della fattura, **salvataggio in pdf** scrivendo nel nome del file il numero della fattura e la data corrente (per archiviazione). 
 
 ## Altre Lezioni di Excel
 Se non hai capito molto di quello detto finora o se hai capito eccome :) in entrambi i casi puoi **migliorare le tue capacità con Excel**.
